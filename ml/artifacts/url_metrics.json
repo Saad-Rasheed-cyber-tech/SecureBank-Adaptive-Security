@@ -1,0 +1,50 @@
+{
+  "version": "url-chargram-20261221-220027",
+  "dataset": "Unspecified dataset; add citation and licence",
+  "dataset_sha256": "ea0d0fca2ff9221b148e9de1710693e313c18820a206b5ca6279cec79af6de14",
+  "rows_used": 200000,
+  "class_counts": {
+    "0": 114632,
+    "1": 85368
+  },
+  "split": "hostname-grouped train/validation/test (60/20/20)",
+  "model": "tfidf_char_ngrams_logistic_regression",
+  "feature_type": "raw_url_char_ngrams_v1",
+  "threshold_selection": "validation FPR <= 0.01",
+  "validation": {
+    "precision": 0.9907407407407407,
+    "recall": 0.9967646566631339,
+    "f1": 0.9937435697800517,
+    "roc_auc": 0.9991597658765207,
+    "pr_auc": 0.9993276048027361,
+    "confusion_matrix": {
+      "tn": 22703,
+      "fp": 167,
+      "fn": 58,
+      "tp": 17869
+    },
+    "rows": 40797,
+    "threshold": 0.09407029979952772
+  },
+  "held_out_test": {
+    "precision": 0.9908861973857777,
+    "recall": 0.9939255427918446,
+    "f1": 0.9924035430115599,
+    "roc_auc": 0.9982730715504904,
+    "pr_auc": 0.9985917371902244,
+    "confusion_matrix": {
+      "tn": 22833,
+      "fp": 152,
+      "fn": 101,
+      "tp": 16526
+    },
+    "rows": 39612,
+    "threshold": 0.09407029979952772
+  },
+  "limitations": [
+    "The model learns URL character patterns; it does not fetch or inspect web pages.",
+    "It does not provide live domain reputation, DNS, certificate, or domain-age intelligence.",
+    "Dataset performance does not guarantee detection of newly created phishing domains.",
+    "The model must be retrained periodically with fresh, licensed, labelled data."
+  ]
+}

@@ -1,0 +1,21 @@
+Flask>=3.0
+Flask-SQLAlchemy>=3.1
+SQLAlchemy>=2.0
+psycopg[binary]>=3.1
+python-dotenv
+argon2-cffi
+cryptography
+pqcrypto
+scikit-learn
+joblib
+numpy
+pandas
+opencv-python-headless
+requests
+pytest
+gunicorn; sys_platform != "win32"
+webauthn
+redis>=5.0
+
+# Optional one-time downloader for the UCI PhiUSIIL URL dataset
+ucimlrepo>=0.0.7

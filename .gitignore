@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+ml/data/
+ml/artifacts/*.joblib
+device_key.json
+quantumshield.db
+.venv/.req_hash

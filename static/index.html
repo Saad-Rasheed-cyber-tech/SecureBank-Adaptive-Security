@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#a80f1a">
+<title>Secure Bank — Digital Banking</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="toasts" aria-live="polite"></div>
+<div id="modalRoot" class="modal-backdrop hidden"></div>
+<div id="auth" class="auth-wrap"></div>
+
+<div id="shell" class="shell hidden">
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-mark">SB</div>
+      <div>
+        <strong>Secure Bank</strong>
+        <small>Digital Banking</small>
+      </div>
+    </div>
+    <nav id="nav" class="sidebar-nav" aria-label="Primary Navigation"></nav>
+    <div class="sidebar-foot">
+      <button id="btnLogout" class="btn-logout">Sign Out</button>
+    </div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="btnMenu" class="btn-icon mobile-only" aria-label="Toggle Menu">&#9776;</button>
+        <div>
+          <h1 id="title">Dashboard</h1>
+          <div id="subtitle" class="topbar-sub"></div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button id="btnBell" class="btn-bell" title="Notifications">
+          <span>Alerts</span>
+          <span id="bellBadge" class="pill-count hidden">0</span>
+        </button>
+        <div class="user-pill">
+          <div id="avatar" class="avatar">U</div>
+          <div>
+            <div id="who" class="user-name"></div>
+            <div id="whoRole" class="user-role"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div id="view"></div>
+    </main>
+
+    <nav id="tabbar" class="tabbar" aria-label="Quick navigation"></nav>
+
+    <footer class="foot">
+      Secure Bank Digital Banking &bull; 24/7 Protected Retail Banking &bull; Never share your password, PIN, or verification codes with anyone.
+    </footer>
+  </div>
+</div>
+<script src="/static/fx.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
